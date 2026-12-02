@@ -28,7 +28,6 @@ kanban-plugin: board
 - [ ] #Assets Stop points for sizes sliders (mainly only specific breasts sizes)
 - [ ] #Bug Enable condition on character text layers crashes
 - [ ] #Bug On production version text module font Brush Script MT is not correctly loaded on firefox
-- [ ] #Bug #Room Better error text when trying to switch spaces together with offline character ([Discord report](https://canary.discord.com/channels/872284471611760720/872568378190086174/1520131080806465678))
 - [ ] #Bug #UI It is not possible to create a new space if you are not in your personal space. Bonus points for figuring out coordinated space switch to the new space. [Discord](https://canary.discord.com/channels/872284471611760720/872568378190086174/1533228798345089185)
 - [ ] #Chat Better error and progress output for chat
 - [ ] #Chat Hide original message if all of it is covered by embeds
@@ -96,8 +95,7 @@ kanban-plugin: board
 ## Done
 
 **Complete**
-- [x] #UI Add "debug" settings and hide debug options altogether unless enabled there
-- [x] #UI Permission prompt should better show currently granted permissions and already denied ones
+- [x] #Bug #Room Better error text when trying to switch spaces together with offline character ([Discord report](https://canary.discord.com/channels/872284471611760720/872568378190086174/1520131080806465678))
 
 
 ## On Hold
@@ -144,6 +142,8 @@ kanban-plugin: board
 - [x] #Chat Add a `/wardrobe` command that opens the wardrobe of the specified character (or self if no name is specified)
 - [x] #Core Invite someone along to another space
 - [x] #Core Join space from inside current one
+- [x] #UI Add "debug" settings and hide debug options altogether unless enabled there
+- [x] #UI Permission prompt should better show currently granted permissions and already denied ones
 
 %% kanban:settings
 ```
