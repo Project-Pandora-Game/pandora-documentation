@@ -42,7 +42,6 @@ kanban-plugin: board
 - [ ] #Wardrobe #Performance Improve how saving of saved item collections works while editing them live ([Discord report](https://canary.discord.com/channels/872284471611760720/872568378190086174/1519432434624495858))
 - [ ] #Room Add ability to make the directional path squares larger
 - [ ] #Room Option to display character labels and room device buttons as overlay level. Optionally triggerable by an key (Alt proposed).
-- [ ] #Room special space setting for admins: "dark room" -> the light is out so everyone has a blindness effect of a configurable strength on them
 - [ ] #Room Think about what to do with the random toggles at the end
 - [ ] #Room Add UI to enter a "lead" mode with any displayed wearable item in the room, so you can "carry it around".
 - [ ] #Server Framework: A new framework for minigames (log 25/06/03)
@@ -95,6 +94,7 @@ kanban-plugin: board
 ## Done
 
 **Complete**
+- [x] #Room special space setting for admins: "dark room" -> the light is out so everyone has a blindness effect of a configurable strength on them
 - [x] #Bug #Room Better error text when trying to switch spaces together with offline character ([Discord report](https://canary.discord.com/channels/872284471611760720/872568378190086174/1520131080806465678))
 
 
