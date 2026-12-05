@@ -22,7 +22,7 @@ kanban-plugin: board
 - [ ] #Assets Prerequisites on body sizes for assets
 - [ ] #Assets Repository: Check snake_case filenaming
 - [ ] #Assets Room devices: "Isolation" toggle, similar to Bound Usage, that prevents characters inside from interacting with outside of the device (log 11/10/2025 with Zara)
-- [ ] #Assets Room devices: Ability to scale if there is no character slot
+- [ ] #Assets Room devices: Ability to scale and mirror if there is no character slot
 - [ ] #Assets Split arms at elbow and add 6 new layer priorities for hands, lower_arms, and upper_arms ([#36](https://github.com/Project-Pandora-Game/pandora-assets/issues/36)), ([#269](https://github.com/Project-Pandora-Game/pandora/issues/269))
 - [ ] #Assets Split legs control
 - [ ] #Assets Stop points for sizes sliders (mainly only specific breasts sizes)
@@ -57,7 +57,6 @@ kanban-plugin: board
 - [ ] #UI Contacts: Split into contacts and DM subscreens
 - [ ] #UI Contacts: Think about what to use instead of tables (might be fine by now~ )
 - [ ] #UI Tutorials: Highlighting of character name on canvas
-- [ ] #Wardrobe Add the option to show the chat also while in the wardrobe view (kinda done with notifications?)
 - [ ] #Wardrobe Module Type Split & Allow freezing item's setup
 - [ ] #Wardrobe Alternative layout for mobile and TVs (portrait variant, overlapping panes)
 - [ ] #Wardrobe Change asset creation to default to grid mode, revisit how many columns to show for which screens, save the list/grid toggle state locally
@@ -95,7 +94,6 @@ kanban-plugin: board
 
 **Complete**
 - [x] #Room special space setting for admins: "dark room" -> the light is out so everyone has a blindness effect of a configurable strength on them
-- [x] #Bug #Room Better error text when trying to switch spaces together with offline character ([Discord report](https://canary.discord.com/channels/872284471611760720/872568378190086174/1520131080806465678))
 
 
 ## On Hold
@@ -144,6 +142,7 @@ kanban-plugin: board
 - [x] #Core Join space from inside current one
 - [x] #UI Add "debug" settings and hide debug options altogether unless enabled there
 - [x] #UI Permission prompt should better show currently granted permissions and already denied ones
+- [x] #Bug #Room Better error text when trying to switch spaces together with offline character
 
 %% kanban:settings
 ```
